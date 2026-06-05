@@ -1,0 +1,8 @@
+.DS_Store
+.idea/
+.codebuddy/
+*.zip
+*.gz
+kddcup_data.csv
+kddcup_data.gz
+.ipynb_checkpoints/
